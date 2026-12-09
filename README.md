@@ -2,6 +2,10 @@
 
 # Laravel Rust FAQ
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-faq?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-faq/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-faq/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-faq/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-faq?style=flat-square)](LICENSE.md)
+
 Translatable FAQs for [Laravel for Rust](https://laravel.com/rust):
 
 - `faq_categories`: translatable name, unique slug, order, active flag
