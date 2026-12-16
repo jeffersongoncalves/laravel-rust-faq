@@ -12,10 +12,10 @@ keywords = ["laravel", "faq", "i18n", "translatable", "cms"]
 name = "laravel_rust_faq"
 
 [dependencies]
-laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
+laravel-rust = { version = "0.3.0", default-features = false, features = ["database"] }
 serde = { version = "1", features = ["derive"] }
 
 [dev-dependencies]
-laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+laravel-rust = { version = "0.3.0", default-features = false, features = ["database-sqlite"] }
 serde_json = "1"
 tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
